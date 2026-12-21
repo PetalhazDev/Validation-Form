@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Entry Desk | Register and Login</title>
+<link rel="stylesheet" href="styles.css">
+<script src="script.js" defer></script>
+</head>
+<body>
+
+<main class="page">
+
+<section class="infoPanel">
+<p class="brandName">Entry Desk</p>
+<h1 class="infoHeading">Every field is checked before your account exists.</h1>
+<p class="infoText">Type in the password box and watch each rule turn from open to met. Nothing is sent until every rule passes.</p>
+
+<ul class="ruleList" id="ruleList">
+<li class="ruleItem" id="ruleLength">
+<span class="ruleMark"></span>
+<span class="ruleLabel">At least 8 characters</span>
+</li>
+<li class="ruleItem" id="ruleUpper">
+<span class="ruleMark"></span>
+<span class="ruleLabel">One uppercase letter</span>
+</li>
+<li class="ruleItem" id="ruleLower">
+<span class="ruleMark"></span>
+<span class="ruleLabel">One lowercase letter</span>
+</li>
+<li class="ruleItem" id="ruleNumber">
+<span class="ruleMark"></span>
+<span class="ruleLabel">One number</span>
+</li>
+<li class="ruleItem" id="ruleSymbol">
+<span class="ruleMark"></span>
+<span class="ruleLabel">One symbol such as ! or @</span>
+</li>
+</ul>
+
+<p class="credit">Built by Babatunde Peter</p>
+</section>
+
+<section class="formPanel">
+
+<div class="tabRow">
+<button class="tabButton isActive" id="tabRegister" type="button">Register</button>
+<button class="tabButton" id="tabLogin" type="button">Login</button>
+</div>
+
+<div class="formWrap" id="registerWrap">
+
+<form class="authForm" id="registerForm" novalidate>
+<h2 class="formHeading">Create your account</h2>
+<p class="formHint">It takes less than a minute.</p>
+
+<div class="fieldGroup">
+<label class="fieldLabel" for="fullName">Full name</label>
+<input
+class="fieldInput"
+type="text"
+id="fullName"
+name="fullName"
+placeholder="Ada Okafor"
+>
+<p class="errorText" id="fullNameError" role="alert"></p>
+</div>
+
+<div class="fieldGroup">
+<label class="fieldLabel" for="registerEmail">Email address</label>
+<input
+class="fieldInput"
+type="email"
+id="registerEmail"
+name="registerEmail"
+placeholder="name@example.com"
+>
+<p class="errorText" id="registerEmailError" role="alert"></p>
+</div>
+
+<div class="fieldGroup">
+<label class="fieldLabel" for="registerPassword">Password</label>
+<div class="inputRow">
+<input
+class="fieldInput"
+type="password"
+id="registerPassword"
+name="registerPassword"
+placeholder="Create a strong password"
+>
+<button class="toggleButton" id="toggleRegisterPassword" type="button">Show</button>
+</div>
+<p class="errorText" id="registerPasswordError" role="alert"></p>
+</div>
+
+<div class="fieldGroup">
+<label class="fieldLabel" for="confirmPassword">Confirm password</label>
+<div class="inputRow">
+<input
+class="fieldInput"
+type="password"
+id="confirmPassword"
+name="confirmPassword"
+placeholder="Type the password again"
+>
+<button class="toggleButton" id="toggleConfirmPassword" type="button">Show</button>
+</div>
+<p class="errorText" id="confirmPasswordError" role="alert"></p>
+</div>
+
+<div class="fieldGroup">
+<label class="checkLabel" for="termsCheck">
+<input
+class="checkInput"
+type="checkbox"
+id="termsCheck"
+name="termsCheck"
+>
+<span class="checkText">I agree to the terms of use</span>
+</label>
+<p class="errorText" id="termsError" role="alert"></p>
+</div>
+
+<button class="submitButton" type="submit">Create account</button>
+</form>
+
+<div class="successPanel" id="registerSuccess" hidden>
+<p class="successTitle">Account created</p>
+<p class="successText" id="registerSuccessText"></p>
+<button class="submitButton" id="goToLogin" type="button">Go to login</button>
+</div>
+
+</div>
+
+<div class="formWrap" id="loginWrap" hidden>
+
+<form class="authForm" id="loginForm" novalidate>
+<h2 class="formHeading">Welcome back</h2>
+<p class="formHint">Enter the details you registered with.</p>
+
+<div class="fieldGroup">
+<label class="fieldLabel" for="loginEmail">Email address</label>
+<input
+class="fieldInput"
+type="email"
+id="loginEmail"
+name="loginEmail"
+placeholder="name@example.com"
+>
+<p class="errorText" id="loginEmailError" role="alert"></p>
+</div>
+
+<div class="fieldGroup">
+<label class="fieldLabel" for="loginPassword">Password</label>
+<div class="inputRow">
+<input
+class="fieldInput"
+type="password"
+id="loginPassword"
+name="loginPassword"
+placeholder="Your password"
+>
+<button class="toggleButton" id="toggleLoginPassword" type="button">Show</button>
+</div>
+<p class="errorText" id="loginPasswordError" role="alert"></p>
+</div>
+
+<button class="submitButton" type="submit">Log in</button>
+</form>
+
+<div class="successPanel" id="loginSuccess" hidden>
+<p class="successTitle">You are logged in</p>
+<p class="successText" id="loginSuccessText"></p>
+<button class="submitButton" id="resetLogin" type="button">Back to the form</button>
+</div>
+
+</div>
+
+</section>
+
+</main>
+
+</body>
+</html>
