@@ -70,39 +70,3 @@ Login rules:
 * Password is required
 * A wrong email or wrong password both show the same message, so the form never reveals which emails have accounts
 
-## Security Notes
-
-This project is a frontend practice build, and it is important to be clear about its limits.
-
-* Accounts live in the browser's localStorage, so anyone with access to the device can read, copy or delete them
-* Passwords are hashed with SHA 256 and salted with the email address before saving, which is better than plain text but is not a replacement for a server side system
-* There is no rate limiting, account lockout or session handling
-* Client side validation improves the experience but can always be bypassed, so a real application must repeat every check on a server
-
-Do not use real passwords while testing.
-
-## Design Decisions
-
-* A strict no inline CSS rule, with all styling in `styles.css`
-* No gradients, no emoji and no decorative graphics that carry no meaning
-* A flat colour palette with strong contrast so errors, valid fields and focus states are easy to tell apart
-* Password rules shown as a live checklist, so users see what is missing before they submit
-* Native HTML validation switched off with `novalidate`, so the custom messages are the only ones shown
-
-## Roadmap
-
-The current version covers the frontend only. Planned next steps:
-
-* A Node.js and Express backend with MongoDB for real account storage
-* Password hashing with bcrypt on the server
-* Login sessions with JSON Web Tokens and a remember me option
-* Email verification after registration
-* Forgot password and reset password flow
-* Rate limiting and security headers
-* Deployment on Render
-
-## Author
-
-Built by Babatunde Peter.
-
-GitHub: [PetalhazDev](https://github.com/PetalhazDev)
